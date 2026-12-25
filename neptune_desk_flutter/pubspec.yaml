@@ -1,0 +1,22 @@
+name: neptune_desk_flutter
+description: Neptune Desk - local printer control for Elegoo Neptune 4 Pro.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.2
+  file_picker: ^10.3.10
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
